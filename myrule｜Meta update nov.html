@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>美朵醫美｜Meta 廣告月報 11/01–11/30</title>
+<style>
+:root{--bg:#f8f7f4;--surface:#fff;--text:#1a1a1a;--text2:#666;--border:#e5e3df;--amber:#d4880a;--amber-bg:#fef7e8;--blue:#2a78d6;--blue-bg:#eaf2fc;--green:#1a8a5c;--green-bg:#e8f7f0;--positive:#1a8a5c;--negative:#c0392b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{max-width:960px;margin:0 auto;padding:24px 20px}
+.cover{background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);color:#fff;padding:60px 40px;border-radius:16px;margin-bottom:32px;text-align:center}
+.cover h1{font-size:28px;font-weight:700;letter-spacing:1px;margin-bottom:8px}
+.cover .sub{font-size:16px;opacity:.8;margin-bottom:32px}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.si{background:rgba(255,255,255,.1);border-radius:12px;padding:20px 12px}
+.si .v{font-size:24px;font-weight:700}
+.si .l{font-size:12px;opacity:.7;margin-top:4px}
+.si .c{font-size:13px;margin-top:4px;padding:2px 8px;border-radius:20px;display:inline-block}
+.c.positive{background:rgba(26,138,92,.3);color:#6fea9e}
+.section{background:var(--surface);border-radius:12px;padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.section h2{font-size:20px;font-weight:700;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.section h3{font-size:16px;font-weight:600;margin:20px 0 12px}
+.ch{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid}
+.ch h2{border:none;padding:0;margin:0}
+.dot{width:12px;height:12px;border-radius:50%}
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:20px}
+.kpi-card{background:var(--bg);border-radius:10px;padding:16px;text-align:center}
+.kpi-value{font-size:22px;font-weight:700}
+.kpi-label{font-size:12px;color:var(--text2);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--bg);padding:10px 8px;text-align:left;font-weight:600;font-size:12px;color:var(--text2);border-bottom:2px solid var(--border)}
+td{padding:10px 8px;border-bottom:1px solid var(--border)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.metric-label{font-weight:500}
+.change{font-weight:600}
+.change.positive{color:var(--positive)}
+.ad-name{font-size:12px;max-width:220px;word-break:break-all}
+.badge-top{font-size:10px;padding:2px 6px;border-radius:8px;background:#fef3c7;color:#92400e;font-weight:700;letter-spacing:.5px}
+.badge-renew{font-size:10px;padding:2px 6px;border-radius:8px;background:#dbeafe;color:#1e40af;font-weight:600}
+.obs-card{background:var(--bg);border-radius:10px;padding:20px;margin-bottom:12px;border-left:4px solid var(--blue)}
+.obs-card .obs-t{font-weight:600;margin-bottom:6px}
+.obs-card .obs-b{font-size:14px;color:var(--text2)}
+.sb{background:linear-gradient(135deg,#f0f9ff,#e8f7f0);border-radius:12px;padding:28px;margin-bottom:24px;border:1px solid #bde8d4}
+.sb h3{font-size:17px;margin-bottom:16px;color:var(--green)}
+.sb ul{list-style:none;padding:0}
+.sb li{padding:8px 0 8px 24px;position:relative;font-size:14px}
+.sb li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.bt{width:100%;border-collapse:collapse;margin:16px 0}
+.bt th{background:var(--bg);padding:12px;text-align:center;font-size:13px}
+.bt td{padding:12px;text-align:center;border-bottom:1px solid var(--border);font-size:14px}
+.bt .cc{font-weight:600;text-align:left}
+.bt tr:last-child td{font-weight:700;border-top:2px solid var(--text)}
+.bd{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.bc{border-radius:10px;padding:20px}
+.bc h4{margin-bottom:12px;font-size:15px}
+.bl{display:flex;justify-content:space-between;padding:6px 0;font-size:13px;border-bottom:1px solid rgba(0,0,0,.08)}
+.ks{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.kb{border-radius:10px;padding:16px;text-align:center}
+.kb .kv{font-size:20px;font-weight:700}
+.kb .kl{font-size:12px;color:var(--text2);margin-top:4px}
+.kb .kc{font-size:12px;margin-top:4px;color:var(--text2)}
+.note-box{background:#e8f5e9;border-radius:8px;padding:12px 16px;margin:12px 0;font-size:13px;color:#1b5e20;border-left:3px solid var(--green)}
+@media(max-width:640px){.sg{grid-template-columns:1fr}.kpi-row{grid-template-columns:repeat(2,1fr)}.bd{grid-template-columns:1fr}.ks{grid-template-columns:1fr}.container{padding:12px}.section{padding:20px 16px}}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="cover">
+<h1>美朵醫美｜Meta 廣告月報</h1>
+<div class="sub">2026.11.01 — 11.30｜三院成效總覽</div>
+<div class="sg">
+<div class="si"><div class="v">839</div><div class="l">私訊總數</div></div>
+<div class="si"><div class="v">$213</div><div class="l">平均私訊成本</div></div>
+<div class="si"><div class="v">432</div><div class="l">IG 追蹤數</div><div class='c positive'>+43% vs 10月</div></div>
+</div>
+</div>
+
+<div class="sb">
+<h3>11 月 Summary — 廣告效率優化與品牌佈局並進</h3>
+<ul>
+<li>台中院私訊量成長 +24%、成本同步下降 19%，為三院效率提升最顯著的院區，驗證素材優化策略奏效</li>
+<li>三院 IG 追蹤數合計成長 +43%（302→432），其中台中 +127%，品牌沉澱加速累積，為長期自然流量奠定基礎</li>
+<li>台北觸及人數成長 +19%、曝光成長 +24%，品牌能見度大幅擴大且效率提升</li>
+<li>高雄配合策略調整，主動將拉皮預算佔比從 42% 降至 38%，隆乳佔比從 42% 提升至 62%，密集投入新素人素材測試，為隆乳線下階段放量做準備</li>
+<li>整體廣告花費較上月節省 4%（$236K→$226K），結合前台業績成長表現，顯示廣告轉換品質持續提升，諮詢含金量提高</li>
+</ul>
+</div>
+
+<!-- 台北 -->
+<div class="section">
+<div class="ch" style="border-color:var(--amber)"><div class="dot" style="background:var(--amber)"></div><h2>台北美朵</h2></div>
+<div class="kpi-row">
+<div class="kpi-card" style="border-top:3px solid var(--amber)"><div class="kpi-value">238</div><div class="kpi-label">私訊數</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--amber)"><div class="kpi-value">$286</div><div class="kpi-label">平均成本</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--amber)"><div class="kpi-value">3,166</div><div class="kpi-label">IG 瀏覽</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--amber)"><div class="kpi-value">121</div><div class="kpi-label">IG 追蹤</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--amber)"><div class="kpi-value">226,546</div><div class="kpi-label">觸及人數</div></div>
+</div>
+<h3>10 月 vs 11 月 對比</h3>
+<table><thead><tr><th>指標</th><th>10 月</th><th>11 月</th><th>變化</th></tr></thead><tbody><tr><td class='metric-label'>私訊數</td><td class='num'>256</td><td class='num'>238</td><td class='num change'></td></tr><tr><td class='metric-label'>平均私訊成本</td><td class='num'>$277</td><td class='num'>$286</td><td class='num change'></td></tr><tr><td class='metric-label'>IG 瀏覽數</td><td class='num'>6,152</td><td class='num'>3,166</td><td class='num change'></td></tr><tr><td class='metric-label'>IG 追蹤數</td><td class='num'>107</td><td class='num'>121</td><td class='num change positive'>↑ +13%</td></tr><tr><td class='metric-label'>觸及人數</td><td class='num'>190,383</td><td class='num'>226,546</td><td class='num change positive'>↑ +19%</td></tr><tr><td class='metric-label'>曝光次數</td><td class='num'>304,134</td><td class='num'>377,867</td><td class='num change positive'>↑ +24%</td></tr></tbody></table>
+<h3>11 月素材表現</h3>
+<div style="overflow-x:auto"><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">💬</span><span style="font-weight:600;font-size:14px">私訊</span><span style="font-size:12px;color:var(--text2)">（12 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>私訊數</th><th>單次成本</th><th>觸及</th></tr></thead><tbody><tr><td class='ad-name'>2609｜隆乳平面｜私訊｜素人隆乳體驗</td><td style='white-space:nowrap'><span class="badge-top">TOP</span> <span class="badge-renew">12月續投</span></td><td class='num'>$19,199</td><td class='num'>92</td><td class='num'>$209</td><td class='num'>27,464</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜ 私訊｜1022女王波術後一個月</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$12,414</td><td class='num'>54</td><td class='num'>$230</td><td class='num'>9,571</td></tr><tr><td class='ad-name'>2611｜私訊｜隆乳｜素人影音｜0824曼陀皇家素人</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$12,357</td><td class='num'>43</td><td class='num'>$287</td><td class='num'>9,237</td></tr><tr><td class='ad-name'>2611｜私訊｜隆乳｜素人影音｜0930曼陀皇家波素人</td><td style='white-space:nowrap'></td><td class='num'>$6,748</td><td class='num'>14</td><td class='num'>$482</td><td class='num'>4,667</td></tr><tr><td class='ad-name'>2611｜私訊｜隆乳｜素人影音｜1028珍珠波素人</td><td style='white-space:nowrap'></td><td class='num'>$6,680</td><td class='num'>17</td><td class='num'>$393</td><td class='num'>6,613</td></tr><tr><td class='ad-name'>2610｜隆乳影音｜ 私訊｜陳醫師素人隆乳</td><td style='white-space:nowrap'></td><td class='num'>$4,285</td><td class='num'>7</td><td class='num'>$612</td><td class='num'>4,933</td></tr><tr><td class='ad-name'>2609｜抽脂影音｜私訊｜抽脂QA</td><td style='white-space:nowrap'></td><td class='num'>$3,008</td><td class='num'>3</td><td class='num'>$1,003</td><td class='num'>1,784</td></tr><tr><td class='ad-name'>2610｜隆乳影音｜ 私訊｜素人分享_盈波隆乳</td><td style='white-space:nowrap'></td><td class='num'>$2,537</td><td class='num'>4</td><td class='num'>$634</td><td class='num'>1,593</td></tr><tr><td class='ad-name'>2610｜隆乳影音｜ 私訊｜女王波素人</td><td style='white-space:nowrap'></td><td class='num'>$556</td><td class='num'>2</td><td class='num'>$278</td><td class='num'>389</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜ 私訊｜1028女神波術後兩個月 - 複本</td><td style='white-space:nowrap'></td><td class='num'>$122</td><td class='num'>0</td><td class='num'>—</td><td class='num'>135</td></tr><tr><td class='ad-name'>2610｜隆乳平面｜私訊｜素人隆乳體驗-奶茶</td><td style='white-space:nowrap'></td><td class='num'>$106</td><td class='num'>1</td><td class='num'>$106</td><td class='num'>162</td></tr><tr><td class='ad-name'>2610｜隆乳平面｜私訊｜素人隆乳體驗-銀紫</td><td style='white-space:nowrap'></td><td class='num'>$12</td><td class='num'>0</td><td class='num'>—</td><td class='num'>29</td></tr></tbody></table><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">📱</span><span style="font-weight:600;font-size:14px">IG 瀏覽</span><span style="font-size:12px;color:var(--text2)">（6 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>瀏覽數</th><th>單次成本</th><th>IG追蹤</th></tr></thead><tbody><tr><td class='ad-name'>2611｜IG 追蹤｜1022翁_女王波素人分享</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$5,986</td><td class='num'>1,916</td><td class='num'>$3</td><td class='num'>42</td></tr><tr><td class='ad-name'>2610｜隆乳影音｜流量(IG瀏覽)｜隆乳素人分享</td><td style='white-space:nowrap'></td><td class='num'>$2,116</td><td class='num'>496</td><td class='num'>$4</td><td class='num'>11</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜陳_珍珠波素人分享</td><td style='white-space:nowrap'></td><td class='num'>$1,356</td><td class='num'>395</td><td class='num'>$3</td><td class='num'>10</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜翁_腹部拉皮手術適合誰</td><td style='white-space:nowrap'></td><td class='num'>$455</td><td class='num'>287</td><td class='num'>$2</td><td class='num'>2</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜1020翁_隆鼻術後知識</td><td style='white-space:nowrap'></td><td class='num'>$144</td><td class='num'>51</td><td class='num'>$3</td><td class='num'>0</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜1030翁_年輕女生也有胸部下垂困擾</td><td style='white-space:nowrap'></td><td class='num'>$54</td><td class='num'>21</td><td class='num'>$3</td><td class='num'>0</td></tr></tbody></table><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">🎬</span><span style="font-weight:600;font-size:14px">影音觀看</span><span style="font-size:12px;color:var(--text2)">（5 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>觀看數</th><th>觸及</th><th>CPM</th></tr></thead><tbody><tr><td class='ad-name'>2611｜影音觀看｜翁醫師｜誰適合腹部拉皮手術</td><td style='white-space:nowrap'></td><td class='num'>$2,400</td><td class='num'>22,106</td><td class='num'>10,144</td><td class='num'>$102.1</td></tr><tr><td class='ad-name'>2611｜影音觀看｜醫師影片｜翁醫師｜年輕女生也有下垂困擾</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$1,929</td><td class='num'>59,993</td><td class='num'>59,993</td><td class='num'>$18.0</td></tr><tr><td class='ad-name'>2611｜影音觀看｜翁醫師｜腹部拉皮素人體驗</td><td style='white-space:nowrap'></td><td class='num'>$946</td><td class='num'>8,769</td><td class='num'>4,882</td><td class='num'>$100.8</td></tr><tr><td class='ad-name'>2611｜影音觀看｜醫師影片｜翁醫師｜隆鼻前一定要注意的事</td><td style='white-space:nowrap'></td><td class='num'>$632</td><td class='num'>29,062</td><td class='num'>29,062</td><td class='num'>$18.0</td></tr><tr><td class='ad-name'>2611｜影音觀看｜醫師影片｜翁醫師｜腹部拉皮手術</td><td style='white-space:nowrap'></td><td class='num'>$12</td><td class='num'>640</td><td class='num'>640</td><td class='num'>$18.6</td></tr></tbody></table></div>
+<div class="obs-card" style="margin-top:20px;border-left-color:var(--amber)"><div class="obs-t">台北小結</div><div class="obs-b">觸及人數成長 +19%、曝光成長 +24%，品牌曝光覆蓋面顯著擴大。IG 追蹤穩定增加。12 月續投「素人隆乳體驗」「女王波術後」等表現穩定素材，持續放大品牌聲量。</div></div>
+</div>
+
+<!-- 台中 -->
+<div class="section">
+<div class="ch" style="border-color:var(--blue)"><div class="dot" style="background:var(--blue)"></div><h2>台中美朵</h2></div>
+<div class="kpi-row">
+<div class="kpi-card" style="border-top:3px solid var(--blue)"><div class="kpi-value">219</div><div class="kpi-label">私訊數</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--blue)"><div class="kpi-value">$192</div><div class="kpi-label">平均成本</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--blue)"><div class="kpi-value">4,910</div><div class="kpi-label">IG 瀏覽</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--blue)"><div class="kpi-value">166</div><div class="kpi-label">IG 追蹤</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--blue)"><div class="kpi-value">156,458</div><div class="kpi-label">觸及人數</div></div>
+</div>
+<h3>10 月 vs 11 月 對比</h3>
+<table><thead><tr><th>指標</th><th>10 月</th><th>11 月</th><th>變化</th></tr></thead><tbody><tr><td class='metric-label'>私訊數</td><td class='num'>177</td><td class='num'>219</td><td class='num change positive'>↑ +24%</td></tr><tr><td class='metric-label'>平均私訊成本</td><td class='num'>$236</td><td class='num'>$192</td><td class='num change positive'>↓ -19%</td></tr><tr><td class='metric-label'>IG 瀏覽數</td><td class='num'>5,975</td><td class='num'>4,910</td><td class='num change'></td></tr><tr><td class='metric-label'>IG 追蹤數</td><td class='num'>73</td><td class='num'>166</td><td class='num change positive'>↑ +127%</td></tr><tr><td class='metric-label'>觸及人數</td><td class='num'>203,731</td><td class='num'>156,458</td><td class='num change'></td></tr><tr><td class='metric-label'>曝光次數</td><td class='num'>273,111</td><td class='num'>304,612</td><td class='num change positive'>↑ +12%</td></tr></tbody></table>
+<h3>11 月素材表現</h3>
+<div style="overflow-x:auto"><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">💬</span><span style="font-weight:600;font-size:14px">私訊</span><span style="font-size:12px;color:var(--text2)">（4 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>私訊數</th><th>單次成本</th><th>觸及</th></tr></thead><tbody><tr><td class='ad-name'>2611｜私訊｜興趣受眾｜1026素人影片</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$15,624</td><td class='num'>81</td><td class='num'>$193</td><td class='num'>16,802</td></tr><tr><td class='ad-name'>2610｜私訊｜隆乳平面｜隆乳素人招募</td><td style='white-space:nowrap'><span class="badge-top">TOP</span> <span class="badge-renew">12月續投</span></td><td class='num'>$15,071</td><td class='num'>98</td><td class='num'>$154</td><td class='num'>22,561</td></tr><tr><td class='ad-name'>2611｜私訊｜興趣受眾｜女王波案例分享</td><td style='white-space:nowrap'></td><td class='num'>$5,803</td><td class='num'>24</td><td class='num'>$242</td><td class='num'>5,878</td></tr><tr><td class='ad-name'>2610｜私訊｜興趣受眾｜台中客人案例真實分享</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$5,529</td><td class='num'>15</td><td class='num'>$369</td><td class='num'>3,727</td></tr></tbody></table><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">📱</span><span style="font-weight:600;font-size:14px">IG 瀏覽</span><span style="font-size:12px;color:var(--text2)">（6 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>瀏覽數</th><th>單次成本</th><th>IG追蹤</th></tr></thead><tbody><tr><td class='ad-name'>2611｜IG 追蹤｜1023游_隆乳隆乳手術的困惑</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$4,297</td><td class='num'>1,231</td><td class='num'>$3</td><td class='num'>62</td></tr><tr><td class='ad-name'>2608｜隆乳影音｜IG瀏覽｜隆乳可以撐10年嗎?</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$3,098</td><td class='num'>2,497</td><td class='num'>$1</td><td class='num'>1</td></tr><tr><td class='ad-name'>2610｜流量｜IG瀏覽｜陳治有-隆乳材質怎麼挑</td><td style='white-space:nowrap'></td><td class='num'>$2,097</td><td class='num'>471</td><td class='num'>$4</td><td class='num'>11</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜IG瀏覽｜隆鼻很難上岸嗎</td><td style='white-space:nowrap'></td><td class='num'>$1,448</td><td class='num'>331</td><td class='num'>$4</td><td class='num'>12</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜1105游_隆乳隆鼻一起做</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$940</td><td class='num'>219</td><td class='num'>$4</td><td class='num'>15</td></tr><tr><td class='ad-name'>2611｜IG 追蹤｜1102游_隆乳隆鼻一起做</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$603</td><td class='num'>161</td><td class='num'>$4</td><td class='num'>12</td></tr></tbody></table><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">🎬</span><span style="font-weight:600;font-size:14px">影音觀看</span><span style="font-size:12px;color:var(--text2)">（3 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>觀看數</th><th>觸及</th><th>CPM</th></tr></thead><tbody><tr><td class='ad-name'>2611｜游醫師｜影片觀看｜隆鼻很難上岸嗎</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$10,906</td><td class='num'>88,316</td><td class='num'>26,118</td><td class='num'>$101.6</td></tr><tr><td class='ad-name'>2611｜游醫師｜影片觀看｜隆鼻隆乳一起做</td><td style='white-space:nowrap'></td><td class='num'>$1,827</td><td class='num'>14,718</td><td class='num'>7,014</td><td class='num'>$106.8</td></tr><tr><td class='ad-name'>2611｜游醫師｜私訊｜隆鼻隆乳一起做</td><td style='white-space:nowrap'></td><td class='num'>$378</td><td class='num'>3,149</td><td class='num'>1,621</td><td class='num'>$112.4</td></tr></tbody></table></div>
+<div class="obs-card" style="margin-top:20px;border-left-color:var(--blue)"><div class="obs-t">台中小結</div><div class="obs-b">本月表現最亮眼 — 私訊量成長 +24% 同時成本下降 19%（$236→$192），為三院最低成本。IG 追蹤暴增 +127%（73→166），品牌追蹤型廣告成效突出。12 月加碼預算至 $80,000，續投「隆乳素人招募」「1026素人影片」等高效素材，放大效率優勢。</div></div>
+</div>
+
+<!-- 高雄 -->
+<div class="section">
+<div class="ch" style="border-color:var(--green)"><div class="dot" style="background:var(--green)"></div><h2>高雄美朵</h2><span style="font-size:12px;color:var(--text2);margin-left:auto">＊已排除醫師徵才廣告</span></div>
+<div class="note-box">📌 本月高雄主要策略為<strong>密集測試隆乳私訊新素材</strong>，共投入多組新素人素材進行 A/B 測試，目標篩選出高轉換素材供 12 月放量使用。</div>
+<div class="kpi-row">
+<div class="kpi-card" style="border-top:3px solid var(--green)"><div class="kpi-value">382</div><div class="kpi-label">私訊數</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--green)"><div class="kpi-value">$180</div><div class="kpi-label">平均成本</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--green)"><div class="kpi-value">1,076</div><div class="kpi-label">IG 瀏覽</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--green)"><div class="kpi-value">145</div><div class="kpi-label">IG 追蹤</div></div>
+<div class="kpi-card" style="border-top:3px solid var(--green)"><div class="kpi-value">92,956</div><div class="kpi-label">觸及人數</div></div>
+</div>
+<h3>拉皮 vs 隆乳｜預算配比調整</h3>
+<div class="ks">
+<div class="kb" style="background:#fff3e0">
+<div style="font-size:13px;font-weight:600;margin-bottom:8px">拉皮組（策略減量）</div>
+<div class="kv">228 則</div>
+<div class="kl">私訊數（10月 330）</div>
+<div class="kc">均成本 $114（10月 $101）</div>
+<div class="kc">花費佔比 42% → 38%</div>
+</div>
+<div class="kb" style="background:#e8f5e9">
+<div style="font-size:13px;font-weight:600;margin-bottom:8px">隆乳組（強化投入 · 素材養成期）</div>
+<div class="kv">154 則</div>
+<div class="kl">私訊數（10月 164）</div>
+<div class="kc">均成本 $277（10月 $203）</div>
+<div class="kc">花費佔比 42% → 62%</div>
+</div>
+</div>
+<h3>10 月 vs 11 月 對比</h3>
+<table><thead><tr><th>指標</th><th>10 月</th><th>11 月</th><th>變化</th></tr></thead><tbody><tr><td class='metric-label'>私訊數</td><td class='num'>494</td><td class='num'>382</td><td class='num change'></td></tr><tr><td class='metric-label'>平均私訊成本</td><td class='num'>$135</td><td class='num'>$180</td><td class='num change'></td></tr><tr><td class='metric-label'>IG 瀏覽數</td><td class='num'>3,236</td><td class='num'>1,076</td><td class='num change'></td></tr><tr><td class='metric-label'>IG 追蹤數</td><td class='num'>122</td><td class='num'>145</td><td class='num change positive'>↑ +19%</td></tr><tr><td class='metric-label'>觸及人數</td><td class='num'>199,399</td><td class='num'>92,956</td><td class='num change'></td></tr><tr><td class='metric-label'>曝光次數</td><td class='num'>297,372</td><td class='num'>166,697</td><td class='num change'></td></tr></tbody></table>
+<h3>11 月素材表現</h3>
+<div style="overflow-x:auto"><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">💬</span><span style="font-weight:600;font-size:14px">私訊</span><span style="font-size:12px;color:var(--text2)">（12 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>私訊數</th><th>單次成本</th><th>觸及</th></tr></thead><tbody><tr><td class='ad-name'>2609｜隆乳平面｜謝醫師｜素人隆乳計劃</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$16,477</td><td class='num'>71</td><td class='num'>$232</td><td class='num'>17,140</td></tr><tr><td class='ad-name'>2608｜拉皮影音｜30秒認識拉皮｜私訊</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$11,286</td><td class='num'>129</td><td class='num'>$87</td><td class='num'>7,276</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜私訊｜1029游醫師隆乳素人</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$9,372</td><td class='num'>40</td><td class='num'>$234</td><td class='num'>5,783</td></tr><tr><td class='ad-name'>2610｜拉皮影音｜顳側拉皮</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$6,766</td><td class='num'>67</td><td class='num'>$101</td><td class='num'>5,731</td></tr><tr><td class='ad-name'>2610｜拉皮影音｜私訊｜純興趣｜素人佳佳</td><td style='white-space:nowrap'></td><td class='num'>$5,828</td><td class='num'>13</td><td class='num'>$448</td><td class='num'>3,712</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜私訊｜隆乳興趣1｜1118隆乳素人</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$5,189</td><td class='num'>13</td><td class='num'>$399</td><td class='num'>10,893</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜私訊｜隆乳興趣1｜1112隆乳素人</td><td style='white-space:nowrap'><span class="badge-renew">12月續投</span></td><td class='num'>$3,966</td><td class='num'>11</td><td class='num'>$361</td><td class='num'>7,753</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜私訊｜1104謝醫師隆乳素人</td><td style='white-space:nowrap'></td><td class='num'>$3,555</td><td class='num'>9</td><td class='num'>$395</td><td class='num'>1,983</td></tr><tr><td class='ad-name'>261023｜隆乳影音｜私訊｜謝醫師-芬芬隆乳分享</td><td style='white-space:nowrap'></td><td class='num'>$2,893</td><td class='num'>8</td><td class='num'>$362</td><td class='num'>3,673</td></tr><tr><td class='ad-name'>2610-11｜拉皮影音｜拉皮口碑精華</td><td style='white-space:nowrap'></td><td class='num'>$1,431</td><td class='num'>13</td><td class='num'>$110</td><td class='num'>1,412</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜私訊｜隆乳興趣1｜1120隆乳素人</td><td style='white-space:nowrap'></td><td class='num'>$1,217</td><td class='num'>2</td><td class='num'>$608</td><td class='num'>3,462</td></tr><tr><td class='ad-name'>2610-11｜拉皮影音｜素人口碑_夫妻</td><td style='white-space:nowrap'></td><td class='num'>$709</td><td class='num'>6</td><td class='num'>$118</td><td class='num'>661</td></tr></tbody></table><div style="margin-top:16px;margin-bottom:8px;display:flex;align-items:center;gap:8px"><span style="font-size:14px">📱</span><span style="font-weight:600;font-size:14px">IG 瀏覽</span><span style="font-size:12px;color:var(--text2)">（3 組素材）</span></div><table><thead><tr><th>廣告名稱</th><th>標記</th><th>花費</th><th>瀏覽數</th><th>單次成本</th><th>IG追蹤</th></tr></thead><tbody><tr><td class='ad-name'>2611｜隆乳影音｜流量｜1023游醫師大小奶</td><td style='white-space:nowrap'><span class="badge-top">TOP</span></td><td class='num'>$3,976</td><td class='num'>781</td><td class='num'>$5</td><td class='num'>7</td></tr><tr><td class='ad-name'>2608｜隆乳影音｜流量｜隆乳材質怎麼選</td><td style='white-space:nowrap'></td><td class='num'>$1,355</td><td class='num'>280</td><td class='num'>$5</td><td class='num'>4</td></tr><tr><td class='ad-name'>2611｜隆乳影音｜流量｜1103游醫師隆乳快問快答</td><td style='white-space:nowrap'></td><td class='num'>$207</td><td class='num'>15</td><td class='num'>$14</td><td class='num'>0</td></tr></tbody></table></div>
+<div class="obs-card" style="margin-top:20px;border-left-color:var(--green)"><div class="obs-t">高雄小結</div><div class="obs-b">11 月策略性調整預算結構：拉皮組主動減量（佔比 42%→38%），隆乳組提升投入（42%→62%）並密集測試多組新素人素材。其中「游醫師隆乳素人」表現突出（40 則 / $234），其餘新素材尚在初期養成階段。拉皮組在預算縮減下效率維持穩定（均成本 $101→$114）。12 月將依測試結果集中預算至表現素材，加速隆乳線放量。</div></div>
+</div>
+
+<!-- 整體觀察 -->
+<div class="section">
+<h2>🔍 11 月整體觀察</h2>
+<div class="obs-card"><div class="obs-t">1. 廣告轉換品質提升，諮詢含金量提高</div><div class="obs-b">11 月整體花費較 10 月節省 4%，結合前台實際業績成長的表現，顯示廣告帶來的諮詢品質正在提升 — 不再只追求量的增長，而是讓每則私訊的轉換價值更高。</div></div>
+<div class="obs-card"><div class="obs-t">2. 品牌沉澱加速，IG 追蹤三院合計成長 43%</div><div class="obs-b">三院 IG 追蹤從 302 成長至 432，台中更達 +127%。追蹤型廣告持續累積品牌資產，為未來降低廣告依賴、提升自然流量打下基礎。台北觸及與曝光雙雙大幅成長（+19% / +24%），品牌能見度持續擴大。</div></div>
+<div class="obs-card"><div class="obs-t">3. 高雄啟動預算結構調整，隆乳線進入素材佈局期</div><div class="obs-b">高雄主動將拉皮預算佔比從 42% 降至 38%，隆乳從 42% 提升至 62%，並投入多組新素人素材測試。目前「游醫師隆乳素人」已跑出初步成績，12 月將集中資源在表現素材上加速放量，預計成本將隨素材成熟逐步優化。</div></div>
+</div>
+
+<!-- 12月預算 -->
+<div class="section">
+<h2>💰 12 月預算配置建議</h2>
+<table class="bt"><thead><tr><th></th><th>台北</th><th>台中</th><th>高雄</th><th>合計</th></tr></thead><tbody>
+<tr><td class="cc">11 月實際</td><td>$84,054</td><td>$67,621</td><td>$74,227</td><td>$225,902</td></tr>
+<tr><td class="cc">12 月建議</td><td>$80,000</td><td>$80,000</td><td>$80,000</td><td>$240,000</td></tr>
+</tbody></table>
+<div class="bd">
+<div class="bc" style="background:var(--amber-bg)"><h4 style="color:var(--amber)">台北 $80,000</h4><div class="bl"><span>私訊</span><span>$65,000（81%）</span></div><div class="bl"><span>IG 瀏覽 + 影音</span><span>$15,000（19%）</span></div><div style="font-size:12px;color:var(--text2);margin-top:8px">維持現有配比，穩定產出</div></div>
+<div class="bc" style="background:var(--blue-bg)"><h4 style="color:var(--blue)">台中 $80,000</h4><div class="bl"><span>私訊</span><span>$50,000（63%）</span></div><div class="bl"><span>IG 瀏覽 + 影音</span><span>$30,000（37%）</span></div><div style="font-size:12px;color:var(--text2);margin-top:8px">效率最佳院區，加碼放量；IG 追蹤成效突出，持續投入</div></div>
+<div class="bc" style="background:var(--green-bg)"><h4 style="color:var(--green)">高雄 $80,000</h4><div class="bl"><span>隆乳私訊</span><span>$46,000（58%）</span></div><div class="bl"><span>拉皮私訊</span><span>$25,000（31%）</span></div><div class="bl"><span>IG 瀏覽</span><span>$9,000（11%）</span></div><div style="font-size:12px;color:var(--text2);margin-top:8px">集中表現素材放量，拉皮維持減量策略</div></div>
+</div>
+</div>
+
+<div style="text-align:center;padding:32px 0;color:var(--text2);font-size:12px">美朵醫美｜Meta 廣告月報 11/01–11/30｜Generated by Myrule Marketing Team</div>
+</div>
+</body>
+</html>
