@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美朵醫美｜Meta 廣告週報 12/1–12/7</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  background: #f5f5f7;
+  color: #1d1d1f;
+  line-height: 1.6;
+}
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.hero {
+  background: linear-gradient(135deg, #2d2d2d 0%, #1a1a2e 100%);
+  color: #fff;
+  border-radius: 20px;
+  padding: 48px 40px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(199,169,132,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-brand {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #c7a984;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.hero-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.hero-date {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.7);
+}
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 32px 0 16px;
+  padding-left: 12px;
+  border-left: 3px solid #c7a984;
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.kpi-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.kpi-card.taipei { border-top: 3px solid #d4a04a; }
+.kpi-card.taichung { border-top: 3px solid #4a90d4; }
+.kpi-card.kh-breast { border-top: 3px solid #4aab6d; }
+.kpi-card.kh-facelift { border-top: 3px solid #7bc88a; }
+.kpi-card.kh-lipo { border-top: 3px solid #5bbfb5; }
+.kpi-card.kh-eyebag { border-top: 3px solid #72c4d4; }
+.kpi-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #666;
+}
+.kpi-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.kpi-item:last-child { border-bottom: none; }
+.kpi-label {
+  font-size: 13px;
+  color: #888;
+}
+.kpi-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d1d1f;
+}
+.clinic-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.clinic-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.clinic-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.clinic-dot.taipei { background: #d4a04a; }
+.clinic-dot.taichung { background: #4a90d4; }
+.clinic-dot.kh-breast { background: #4aab6d; }
+.clinic-dot.kh-facelift { background: #7bc88a; }
+.clinic-dot.kh-lipo { background: #5bbfb5; }
+.clinic-dot.kh-eyebag { background: #72c4d4; }
+.clinic-name {
+  font-size: 17px;
+  font-weight: 600;
+}
+.clinic-subtitle {
+  font-size: 13px;
+  color: #999;
+  margin-left: auto;
+}
+.obs-list {
+  margin: 0 0 20px 0;
+  padding: 0;
+  list-style: none;
+}
+.obs-list li {
+  position: relative;
+  padding: 8px 0 8px 20px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #444;
+}
+.obs-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 15px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #c7a984;
+}
+.ad-table-wrap {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+.ad-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.ad-table thead th {
+  background: #fafafa;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 500;
+  color: #888;
+  border-bottom: 2px solid #eee;
+  white-space: nowrap;
+}
+.ad-table thead th.num {
+  text-align: right;
+}
+.ad-table tbody tr {
+  border-bottom: 1px solid #f5f5f5;
+  transition: background 0.15s;
+}
+.ad-table tbody tr:hover {
+  background: #fafafa;
+}
+.ad-table td {
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+.ad-table td.ad-name {
+  max-width: 320px;
+  font-size: 12.5px;
+  color: #333;
+  word-break: break-all;
+}
+.ad-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.summary-section {
+  background: linear-gradient(135deg, #faf8f5 0%, #f5f0eb 100%);
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+  border: 1px solid #e8e0d5;
+}
+.summary-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1d1d1f;
+}
+.closed-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.closed-section .section-label {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1d1d1f;
+}
+.status-badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+.status-badge.inactive {
+  background: #f0f0f0;
+  color: #888;
+}
+.status-badge.not-delivering {
+  background: #fff3e0;
+  color: #e65100;
+}
+.status-badge.archived {
+  background: #e8eaf6;
+  color: #5c6bc0;
+}
+.footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 12px;
+  color: #bbb;
+}
+@media (max-width: 768px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+  .container { padding: 16px; }
+  .hero { padding: 32px 24px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="hero">
+  <div class="hero-brand">MYRULE AESTHETIC CLINIC</div>
+  <div class="hero-title">Meta 廣告週報</div>
+  <div class="hero-date">2026/12/1（一）– 12/7（日）</div>
+</div>
+
+<div class="section-title">三院 KPI 總覽</div>
+<div class="kpi-grid">
+  <div class="kpi-card taipei">
+    <div class="kpi-card-title">台北</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">87</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$286</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+49</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">74,437</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">104,315</span></div>
+  </div>
+  <div class="kpi-card taichung">
+    <div class="kpi-card-title">台中</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">57</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$280</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+65</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">69,642</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">79,552</span></div>
+  </div>
+  <div class="kpi-card kh-breast">
+    <div class="kpi-card-title">高雄｜隆乳</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">55</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$349</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+30</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">51,571</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">62,368</span></div>
+  </div>
+  <div class="kpi-card kh-facelift">
+    <div class="kpi-card-title">高雄｜拉皮</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">27</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$151</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+17</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">4,170</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">6,028</span></div>
+  </div>
+  <div class="kpi-card kh-lipo">
+    <div class="kpi-card-title">高雄｜抽脂</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">22</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$85</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+8</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">10,629</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">11,991</span></div>
+  </div>
+  <div class="kpi-card kh-eyebag">
+    <div class="kpi-card-title">高雄｜眼袋</div>
+    <div class="kpi-item"><span class="kpi-label">私訊數</span><span class="kpi-value">11</span></div>
+    <div class="kpi-item"><span class="kpi-label">平均私訊成本</span><span class="kpi-value">$102</span></div>
+    <div class="kpi-item"><span class="kpi-label">IG 追蹤數</span><span class="kpi-value">+4</span></div>
+    <div class="kpi-item"><span class="kpi-label">觸及人數</span><span class="kpi-value">1,597</span></div>
+    <div class="kpi-item"><span class="kpi-label">曝光次數</span><span class="kpi-value">2,621</span></div>
+  </div>
+</div>
+
+<!-- 台北 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot taipei"></div>
+    <div class="clinic-name">台北｜重點觀察</div>
+    <div class="clinic-subtitle">19 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週累計帶入 87 則私訊，單次成本 $286，IG 追蹤新增 49 人</li>
+    <li>私訊主力仍集中在素人影片與隆乳平面素材，影片素材的互動表現穩定</li>
+    <li>觸及與曝光維持三院最高，品牌曝光持續累積中</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">2611｜隆乳影音｜私訊｜1022女王波術後一個月</td><td class="num">21</td><td class="num">$150</td><td class="num">3</td><td class="num">3,445</td><td class="num">4,754</td></tr>
+<tr><td class="ad-name">2609｜隆乳平面｜私訊｜素人隆乳體驗</td><td class="num">19</td><td class="num">$215</td><td class="num">5</td><td class="num">8,448</td><td class="num">12,865</td></tr>
+<tr><td class="ad-name">2611｜私訊｜隆乳｜素人影音｜0824曼陀皇家素人</td><td class="num">13</td><td class="num">$251</td><td class="num">5</td><td class="num">2,597</td><td class="num">3,658</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜20-50 美容｜隆乳精華_有價格</td><td class="num">9</td><td class="num">$214</td><td class="num">1</td><td class="num">3,125</td><td class="num">3,685</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳素人｜1112素人影片</td><td class="num">8</td><td class="num">$206</td><td class="num">5</td><td class="num">3,034</td><td class="num">3,488</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜18-45｜隆乳精華_有價格</td><td class="num">7</td><td class="num">$259</td><td class="num">1</td><td class="num">3,444</td><td class="num">4,140</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳素人｜1202素人影片</td><td class="num">6</td><td class="num">$256</td><td class="num">1</td><td class="num">1,777</td><td class="num">2,065</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳素人｜1120素人影片</td><td class="num">3</td><td class="num">$510</td><td class="num">1</td><td class="num">1,939</td><td class="num">2,342</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜18-45｜隆乳精華_無價格</td><td class="num">1</td><td class="num">$704</td><td class="num">1</td><td class="num">1,193</td><td class="num">1,393</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳素人｜1118素人影片</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">738</td><td class="num">798</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1112女王波素人</td><td class="num">0</td><td class="num">—</td><td class="num">26</td><td class="num">10,282</td><td class="num">13,274</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜2000｜1116提乳切口</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">14,823</td><td class="num">17,325</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜2000｜1123提乳切口怎麼選</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">12,380</td><td class="num">15,745</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜2000｜G緊雷射適合自己</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">3,710</td><td class="num">9,437</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜2000｜陳醫師CBCT</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">3,254</td><td class="num">9,044</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1130陳醫師CBCT</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">120</td><td class="num">145</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1116快速認識提乳切口</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">44</td><td class="num">58</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1123提乳手術切口</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">43</td><td class="num">47</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1127黃醫師G緊雷射</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">41</td><td class="num">52</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 台中 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot taichung"></div>
+    <div class="clinic-name">台中｜重點觀察</div>
+    <div class="clinic-subtitle">17 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週累計帶入 57 則私訊，單次成本 $280，IG 追蹤新增 65 人，為三院最高</li>
+    <li>追蹤型廣告成效明確，拉皮素材（游醫師案例影片）本週開始測試投放，帶入 4 則私訊</li>
+    <li>影音觀看類素材持續擴大觸及，法令紋、水波紋、隆鼻等主題穩定曝光中</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">2611｜私訊｜興趣受眾｜1026素人影片</td><td class="num">27</td><td class="num">$142</td><td class="num">4</td><td class="num">5,516</td><td class="num">6,939</td></tr>
+<tr><td class="ad-name">2610｜私訊｜隆乳平面｜隆乳素人招募</td><td class="num">22</td><td class="num">$168</td><td class="num">2</td><td class="num">9,501</td><td class="num">11,888</td></tr>
+<tr><td class="ad-name">2612｜影音｜拉皮｜游醫師｜拉皮案例</td><td class="num">4</td><td class="num">$469</td><td class="num">2</td><td class="num">1,707</td><td class="num">2,535</td></tr>
+<tr><td class="ad-name">2611｜IG 追蹤｜1023游_隆乳隆乳手術的困惑</td><td class="num">1</td><td class="num">$1,612</td><td class="num">17</td><td class="num">11,566</td><td class="num">12,964</td></tr>
+<tr><td class="ad-name">2610｜私訊｜興趣受眾｜台中客人案例真實分享</td><td class="num">1</td><td class="num">$787</td><td class="num">0</td><td class="num">481</td><td class="num">722</td></tr>
+<tr><td class="ad-name">2612｜影音｜觀看數｜1127水波紋影片</td><td class="num">1</td><td class="num">$290</td><td class="num">1</td><td class="num">5,530</td><td class="num">5,641</td></tr>
+<tr><td class="ad-name">2611｜IG 追蹤｜1102游_隆乳隆鼻一起做</td><td class="num">1</td><td class="num">$93</td><td class="num">1</td><td class="num">473</td><td class="num">672</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1127 隆乳水波紋</td><td class="num">0</td><td class="num">—</td><td class="num">14</td><td class="num">15,175</td><td class="num">17,239</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1124 法令紋</td><td class="num">0</td><td class="num">—</td><td class="num">15</td><td class="num">2,050</td><td class="num">2,458</td></tr>
+<tr><td class="ad-name">2612｜影音｜觀看數｜1124法令紋影片</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">5,508</td><td class="num">5,656</td></tr>
+<tr><td class="ad-name">2612｜影音｜觀看數｜1112隆鼻影片</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">5,320</td><td class="num">5,608</td></tr>
+<tr><td class="ad-name">2612｜影音｜觀看數｜1130臉部拉皮影片</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">4,328</td><td class="num">4,371</td></tr>
+<tr><td class="ad-name">2611｜IG 追蹤｜1105游_隆乳隆鼻一起做</td><td class="num">0</td><td class="num">—</td><td class="num">3</td><td class="num">1,370</td><td class="num">1,511</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1130臉部拉皮搭補脂</td><td class="num">0</td><td class="num">—</td><td class="num">4</td><td class="num">378</td><td class="num">465</td></tr>
+<tr><td class="ad-name">2612｜IG 追蹤｜1110 隆鼻材質有哪些</td><td class="num">0</td><td class="num">—</td><td class="num">2</td><td class="num">453</td><td class="num">547</td></tr>
+<tr><td class="ad-name">2610｜私訊｜隆乳平面｜隆乳素人招募 - 複本</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">229</td><td class="num">279</td></tr>
+<tr><td class="ad-name">2612｜影音｜拉皮｜游醫師｜拉皮案例</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">57</td><td class="num">57</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 高雄｜隆乳 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot kh-breast"></div>
+    <div class="clinic-name">高雄｜隆乳｜重點觀察</div>
+    <div class="clinic-subtitle">13 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週累計帶入 55 則私訊，單次成本 $349，IG 追蹤新增 30 人</li>
+    <li>多組素人影片素材持續帶入私訊，1120、1118、1112 三組素人影片為本週主力</li>
+    <li>隆乳精華影片（有價格版本）上線測試，已帶入 7 則私訊，初步反應正向</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">2611｜隆乳影音｜私訊｜隆乳興趣1｜1120隆乳素人</td><td class="num">13</td><td class="num">$238</td><td class="num">6</td><td class="num">8,291</td><td class="num">9,818</td></tr>
+<tr><td class="ad-name">2611｜隆乳影音｜私訊｜1029游醫師隆乳素人</td><td class="num">9</td><td class="num">$346</td><td class="num">4</td><td class="num">2,737</td><td class="num">3,916</td></tr>
+<tr><td class="ad-name">2611｜隆乳影音｜私訊｜隆乳興趣1｜1112隆乳素人</td><td class="num">9</td><td class="num">$312</td><td class="num">4</td><td class="num">6,494</td><td class="num">8,143</td></tr>
+<tr><td class="ad-name">2609｜隆乳平面｜謝醫師｜素人隆乳計劃</td><td class="num">9</td><td class="num">$318</td><td class="num">6</td><td class="num">6,261</td><td class="num">8,285</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳精華影片｜20-50｜有價格版本</td><td class="num">7</td><td class="num">$206</td><td class="num">2</td><td class="num">3,368</td><td class="num">4,313</td></tr>
+<tr><td class="ad-name">2611｜隆乳影音｜私訊｜隆乳興趣1｜1118隆乳素人</td><td class="num">5</td><td class="num">$600</td><td class="num">4</td><td class="num">8,289</td><td class="num">10,451</td></tr>
+<tr><td class="ad-name">2612｜隆乳影音｜隆乳興趣2｜私訊｜1120隆乳素人</td><td class="num">1</td><td class="num">$689</td><td class="num">2</td><td class="num">2,192</td><td class="num">2,512</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜1130隆乳素人</td><td class="num">1</td><td class="num">$313</td><td class="num">0</td><td class="num">5,636</td><td class="num">5,698</td></tr>
+<tr><td class="ad-name">2612｜隆乳影音｜隆乳興趣2｜私訊｜1127隆乳素人</td><td class="num">1</td><td class="num">$255</td><td class="num">0</td><td class="num">360</td><td class="num">460</td></tr>
+<tr><td class="ad-name">2612｜隆乳影音｜隆乳興趣2｜私訊｜1130隆乳素人</td><td class="num">0</td><td class="num">—</td><td class="num">1</td><td class="num">1,155</td><td class="num">1,439</td></tr>
+<tr><td class="ad-name">2612｜隆乳｜私訊｜隆乳精華影片｜20-50｜無價格版本_貼文</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">640</td><td class="num">890</td></tr>
+<tr><td class="ad-name">2612｜隆乳影音｜隆乳興趣2｜私訊｜1112隆乳素人</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">621</td><td class="num">708</td></tr>
+<tr><td class="ad-name">2612｜影音觀看｜單片2000｜1127隆乳素人</td><td class="num">0</td><td class="num">—</td><td class="num">1</td><td class="num">5,527</td><td class="num">5,735</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 高雄｜拉皮 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot kh-facelift"></div>
+    <div class="clinic-name">高雄｜拉皮｜重點觀察</div>
+    <div class="clinic-subtitle">5 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週累計帶入 27 則私訊，單次成本 $151，IG 追蹤新增 17 人</li>
+    <li>拉皮精華影片表現突出，單則帶入 11 則私訊並累積 11 位 IG 追蹤</li>
+    <li>素人招募與口碑素材持續穩定運作中</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">2612｜拉皮｜私訊｜拉皮精華影片</td><td class="num">11</td><td class="num">$138</td><td class="num">11</td><td class="num">1,619</td><td class="num">2,361</td></tr>
+<tr><td class="ad-name">2610｜拉皮影音｜顳側拉皮</td><td class="num">8</td><td class="num">$97</td><td class="num">5</td><td class="num">1,076</td><td class="num">1,270</td></tr>
+<tr><td class="ad-name">2612｜拉皮｜私訊｜素人招募中</td><td class="num">5</td><td class="num">$245</td><td class="num">0</td><td class="num">945</td><td class="num">1,724</td></tr>
+<tr><td class="ad-name">2610-11｜拉皮影音｜拉皮口碑精華</td><td class="num">2</td><td class="num">$72</td><td class="num">1</td><td class="num">189</td><td class="num">216</td></tr>
+<tr><td class="ad-name">2610-11｜拉皮影音｜素人口碑_夫妻</td><td class="num">1</td><td class="num">$409</td><td class="num">0</td><td class="num">341</td><td class="num">457</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 高雄｜抽脂 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot kh-lipo"></div>
+    <div class="clinic-name">高雄｜抽脂｜重點觀察</div>
+    <div class="clinic-subtitle">2 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週累計帶入 22 則私訊，單次成本 $85，為本週全院最低，IG 追蹤新增 8 人</li>
+    <li>抽脂素人案例招募素材上線即帶入 22 則私訊，開局表現佳</li>
+    <li>目前為新開路線，建議持續觀察並擴大測試素材組合</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">2612｜抽脂｜訊息｜抽脂素人案例招募</td><td class="num">22</td><td class="num">$70</td><td class="num">8</td><td class="num">1,693</td><td class="num">3,055</td></tr>
+<tr><td class="ad-name">2612｜抽脂｜抽脂素人案例招募</td><td class="num">0</td><td class="num">—</td><td class="num">0</td><td class="num">8,936</td><td class="num">8,936</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 高雄｜眼袋 -->
+<div class="clinic-section">
+  <div class="clinic-header">
+    <div class="clinic-dot kh-eyebag"></div>
+    <div class="clinic-name">高雄｜眼袋｜重點觀察</div>
+    <div class="clinic-subtitle">1 則廣告</div>
+  </div>
+  <ul class="obs-list">
+    <li>本週帶入 11 則私訊，單次成本 $102，IG 追蹤新增 4 人</li>
+    <li>眼妝受眾素材首波上線即帶入 11 則私訊，受眾鎖定精準</li>
+    <li>與抽脂同為新開路線，後續可依數據決定是否增加素材組數</li>
+  </ul>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>廣告名稱</th><th class="num">私訊</th><th class="num">單次成本</th><th class="num">IG追蹤</th><th class="num">觸及</th><th class="num">曝光</th>
+      </tr></thead>
+      <tbody>
+<tr><td class="ad-name">高雄美朵_眼袋_眼妝受眾</td><td class="num">11</td><td class="num">$102</td><td class="num">4</td><td class="num">1,597</td><td class="num">2,621</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- 整體觀察 -->
+<div class="summary-section">
+  <div class="summary-title">整體觀察</div>
+  <ul class="obs-list">
+    <li>三院本週合計帶入 259 則私訊（台北 87 / 台中 57 / 高雄 115），私訊量穩定</li>
+    <li>高雄本週除隆乳與拉皮持續投放外，新開抽脂與眼袋兩條路線，首週即分別帶入 22 則與 11 則私訊，單次成本均低於 $110，多線佈局初步成效正向</li>
+    <li>台中 IG 追蹤廣告本週新增 65 人，為三院之冠，持續擴大品牌社群基礎</li>
+    <li>各院影音觀看類素材穩定曝光中，為後續再行銷與品牌認知持續鋪路</li>
+  </ul>
+</div>
+
+<!-- 已關閉廣告 -->
+<div class="closed-section">
+  <div class="section-label">本週已關閉廣告</div>
+  <div class="ad-table-wrap">
+    <table class="ad-table">
+      <thead><tr>
+        <th>區域</th><th>廣告名稱</th><th>狀態</th><th class="num">私訊</th>
+      </tr></thead>
+      <tbody>
+<tr><td>台北</td><td class="ad-name">2612｜隆乳｜私訊｜隆乳素人｜1118素人影片</td><td><span class="status-badge inactive">inactive</span></td><td class="num">0</td></tr>
+<tr><td>台北</td><td class="ad-name">2612｜隆乳｜私訊｜18-45｜隆乳精華_無價格</td><td><span class="status-badge not-delivering">not delivering</span></td><td class="num">1</td></tr>
+<tr><td>台中</td><td class="ad-name">2610｜私訊｜隆乳平面｜隆乳素人招募 - 複本</td><td><span class="status-badge inactive">inactive</span></td><td class="num">0</td></tr>
+<tr><td>台中</td><td class="ad-name">2612｜影音｜拉皮｜游醫師｜拉皮案例</td><td><span class="status-badge archived">archived</span></td><td class="num">0</td></tr>
+<tr><td>高雄</td><td class="ad-name">2609｜隆乳平面｜謝醫師｜素人隆乳計劃</td><td><span class="status-badge not-delivering">not delivering</span></td><td class="num">9</td></tr>
+<tr><td>高雄</td><td class="ad-name">2612｜隆乳影音｜興趣2｜1120隆乳素人</td><td><span class="status-badge inactive">inactive</span></td><td class="num">1</td></tr>
+<tr><td>高雄</td><td class="ad-name">2612｜隆乳影音｜興趣2｜1130隆乳素人</td><td><span class="status-badge inactive">inactive</span></td><td class="num">0</td></tr>
+<tr><td>高雄</td><td class="ad-name">2612｜隆乳｜隆乳精華影片｜無價格版本_貼文</td><td><span class="status-badge not-delivering">not delivering</span></td><td class="num">0</td></tr>
+<tr><td>高雄</td><td class="ad-name">2612｜隆乳影音｜興趣2｜1112隆乳素人</td><td><span class="status-badge not-delivering">not delivering</span></td><td class="num">0</td></tr>
+<tr><td>高雄</td><td class="ad-name">2612｜隆乳影音｜興趣2｜1127隆乳素人</td><td><span class="status-badge inactive">inactive</span></td><td class="num">1</td></tr>
+<tr><td>高雄</td><td class="ad-name">2610｜拉皮影音｜顳側拉皮</td><td><span class="status-badge inactive">inactive</span></td><td class="num">8</td></tr>
+<tr><td>高雄</td><td class="ad-name">2610-11｜拉皮影音｜素人口碑_夫妻</td><td><span class="status-badge archived">archived</span></td><td class="num">1</td></tr>
+<tr><td>高雄</td><td class="ad-name">2610-11｜拉皮影音｜拉皮口碑精華</td><td><span class="status-badge archived">archived</span></td><td class="num">2</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="footer">
+  美朵醫美｜Meta 廣告週報｜2026/12/1–12/7
+</div>
+
+</div>
+</body>
+</html>
